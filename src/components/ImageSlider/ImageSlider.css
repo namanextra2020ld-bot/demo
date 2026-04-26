@@ -1,0 +1,30 @@
+.image-slider-container {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.image-slider-container img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.image-slider-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Optional: Add smooth scrolling */
+.image-slider-container {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Hide scrollbar for cleaner look */
+.image-slider-container::-webkit-scrollbar {
+  display: none;
+}
+
+.image-slider-container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
